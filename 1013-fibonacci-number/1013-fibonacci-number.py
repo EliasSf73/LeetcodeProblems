@@ -3,7 +3,7 @@ class Solution(object):
           # we need a cache to store results ( sequences at given index n)
      def fib_recursive(n: int) -> int:
           
-           """Stage 3: plain recursion, no caching."""
+           """plain recursion, no caching."""
           if n==1 or n==0: return n
           else:
               return fib_recursive(n-1)+ fib_recursive(n-2)
@@ -13,7 +13,7 @@ class Solution(object):
 
 
      def fib_memo(n: int) -> int:
-         """Stage 7: top-down recursion with memoization."""
+         """top-down recursion with memoization."""
          memo_cache={}# shared cache for all helper calls
          def helper(m):
              # return if we have already computed it
@@ -30,7 +30,7 @@ class Solution(object):
 
 
      def fib_tabulation(n: int) -> int:
-         """Stage 8: bottom-up tabulation."""
+         """bottom-up tabulation."""
          results=[0,1]
          for i in  range(2,n+1):
              results.append(results[i-1]+ results[i-2])
@@ -38,7 +38,7 @@ class Solution(object):
      
      
      def fib_space_optimized(n: int) -> int:
-         """Stage 9: bottom-up with reduced memory."""
+         """bottom-up with reduced memory."""
          if n<=1: return n
          left,right=0,1
          for i in range(n-2):
