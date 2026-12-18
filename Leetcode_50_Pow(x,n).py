@@ -2,12 +2,7 @@
 https://leetcode.com/problems/powx-n/
 
 Return x raised to the integer power n. n may be negative or zero and fits in a
-32-bit signed integer. Do not use ** or pow().
-
-Work one stage at a time, in order. Unimplemented stages raise
-NotImplementedError and their tests are skipped.
-Run: python3 -m unittest discover -s tests -p "test_p0050*" -v
-"""
+32-bit signed integer."""
 
 
 
