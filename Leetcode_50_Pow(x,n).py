@@ -9,12 +9,6 @@ NotImplementedError and their tests are skipped.
 Run: python3 -m unittest discover -s tests -p "test_p0050*" -v
 """
 
-# Your notes — fill these in, in your own words, before coding each stage.
-# State:
-# Recurrence:
-# Base cases:
-# Recursion tree / overlapping subproblems:
-# Complexity (time / space) per stage:
 
 
 def my_pow_recursive(x: float, n: int) -> float:
