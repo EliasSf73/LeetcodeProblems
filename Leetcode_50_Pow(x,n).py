@@ -7,7 +7,7 @@ Return x raised to the integer power n. n may be negative or zero and fits in a
 
 
 def my_pow_recursive(x: float, n: int) -> float:
-    """Stage 3: your first plain recursive solution (tested only for |n| <= 500)."""
+   
     # 
     if n==0: return 1
     elif n<0:
@@ -16,7 +16,7 @@ def my_pow_recursive(x: float, n: int) -> float:
 
 
 def my_pow_optimized(x: float, n: int) -> float:
-    """Stage 9: a version fast enough for n = -2**31 or 2**31 - 1."""
+  
     if n==0: return 1
     elif n<0:
         half=my_pow_optimized(1/x, -n//2)
