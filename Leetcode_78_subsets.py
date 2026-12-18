@@ -4,15 +4,13 @@ https://leetcode.com/problems/subsets/
 Given a list of distinct integers, return all possible subsets (the power set).
 No duplicate subsets. Any order of subsets, and of elements within a subset, is accepted.
 
-Work one stage at a time, in order. Unimplemented stages raise
-NotImplementedError and their tests are skipped.
-Run: python3 -m unittest discover -s tests -p "test_p0078*" -v
+ -v
 """
 
 
 
 def subsets_recursive(nums: list[int]) -> list[list[int]]:
-    """Stage 3: recursion / backtracking."""
+    """recursion / backtracking."""
     def helper(index=0,chosen=[]):
         if index==len(nums):
             return [chosen]
@@ -27,5 +25,5 @@ def subsets_recursive(nums: list[int]) -> list[list[int]]:
 
 
 def subsets_iterative(nums: list[int]) -> list[list[int]]:
-    """Stage 8 (optional): no recursion."""
+    """ no recursion."""
     raise NotImplementedError
